@@ -1,0 +1,11 @@
+customer_id,order_id,order_date,amount,region
+demo-001,order-001,2026-01-04T10:00:00Z,799.00,North
+demo-001,order-002,2026-03-14T12:30:00Z,1299.00,North
+demo-001,order-003,2026-06-03T09:45:00Z,499.00,North
+demo-002,order-004,2025-11-22T15:15:00Z,2199.00,West
+demo-002,order-005,2026-01-08T11:25:00Z,999.00,West
+demo-003,order-006,2026-02-18T14:10:00Z,349.00,South
+demo-003,order-007,2026-04-21T16:00:00Z,649.00,South
+demo-004,order-008,2025-10-09T08:20:00Z,4599.00,East
+demo-004,order-009,2026-05-12T13:35:00Z,1899.00,East
+demo-005,order-010,2026-06-20T17:40:00Z,749.00,North
