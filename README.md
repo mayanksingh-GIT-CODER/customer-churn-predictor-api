@@ -104,6 +104,8 @@ docker compose up --build
 
 Docker Desktop on Windows requires WSL 2. The repository contains a non-root image and a Compose health check.
 
+![Verified Docker build and healthy container](docs/screenshots/docker-verification.png)
+
 ## Data contract
 
 | Column | Type | Meaning |
