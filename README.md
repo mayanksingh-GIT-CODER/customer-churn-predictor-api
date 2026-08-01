@@ -128,7 +128,13 @@ mypy src
 
 ## Deployment status
 
-The API is reproducible locally and container-ready. A public cloud URL is intentionally not claimed until a deployment account, secret policy, TLS, authentication, rate limiting, and monitoring destination are configured.
+The API is deployed on Railway and its public health and Swagger endpoints were verified on 25 July 2026.
+
+- Live API: https://customer-churn-predictor-api-production.up.railway.app
+- Swagger UI: https://customer-churn-predictor-api-production.up.railway.app/docs
+- Readiness: https://customer-churn-predictor-api-production.up.railway.app/health/ready
+
+The deployed service uses Railway TLS and the checked-in Docker image. Before production use with real customer data, add authentication, rate limiting, secrets management, privacy review, and an observability destination.
 
 ## License
 
